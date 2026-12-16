@@ -3,7 +3,7 @@ import { defineConfig } from 'vite';
 export default defineConfig({
   build: {
     sourcemap: false,
-    minify: 'esbuild',
+    minify: true,
     rollupOptions: {
       output: {
         manualChunks: undefined,
