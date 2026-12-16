@@ -1,0 +1,8 @@
+{
+  "name": "FXDM — FX Institute AutoDM",
+  "description": "Scroll-driven WebGL2 energy-fibre showcase and Instagram AutoDM studio with viral hook analytics and Gemini, Groq, and Cloudflare Neurons AI fallback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

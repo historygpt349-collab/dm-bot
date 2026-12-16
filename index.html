@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FXDM — FX Institute Instagram AutoDM</title>
+    <meta
+      name="description"
+      content="FXDM by FX Institute: Instagram AutoDM studio with live Instagram login, real Reel viral hook scoring, and Gemini, Groq, and Cloudflare Neurons AI fallback."
+    />
+    <meta property="og:title" content="FXDM — FX Institute Instagram AutoDM" />
+    <meta
+      property="og:description"
+      content="Connect Instagram, score Reel viral hooks with AI, and run realistic human-grade AutoDMs."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+  <body>
+    <div id="track" aria-hidden="true"></div>
+    <div id="stage">
+      <canvas id="fibre-canvas" aria-hidden="true"></canvas>
+
+      <!-- Fixed Top Navigation -->
+      <header id="nav" class="fxdm-nav">
+        <a href="#top" class="fxdm-brand" id="nav-brand">
+          <svg
+            class="fxdm-logo"
+            viewBox="0 0 32 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+          >
+            <defs>
+              <linearGradient id="fxdmGold" x1="0" y1="0" x2="32" y2="24" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f4d898" />
+                <stop offset="100%" stop-color="#c8913f" />
+              </linearGradient>
+            </defs>
+            <polygon points="4,22 10,2 15,2 9,22" fill="url(#fxdmGold)" />
+            <polygon points="12.5,22 18.5,2 23.5,2 17.5,22" fill="url(#fxdmGold)" />
+            <polygon points="21,22 25,8 30,8 26,22" fill="url(#fxdmGold)" />
+          </svg>
+          <span class="fxdm-brand-text">FXDM</span>
+        </a>
+
+        <nav class="fxdm-nav-links" aria-label="Primary">
+          <button type="button" class="fxdm-nav-link" data-jump="hero">OVERVIEW</button>
+          <button type="button" class="fxdm-nav-link" data-jump="videos">REELS</button>
+          <button type="button" class="fxdm-nav-link" data-jump="autodm">AUTODM</button>
+          <button type="button" class="fxdm-nav-link" data-jump="ai">AI ENGINE</button>
+        </nav>
+
+        <button type="button" class="fxdm-nav-ig-cta" id="nav-ig-btn">
+          <span class="ig-glyph" aria-hidden="true"></span>
+          <span id="nav-ig-label">LOGIN WITH INSTAGRAM</span>
+        </button>
+      </header>
+
+      <!-- Story Moment 1: Hero + Live Entry Card -->
+      <section id="hero" class="story-block hero-block" aria-label="FXDM Hero">
+        <div class="hero-left">
+          <div class="eyebrow" id="hero-eyebrow">
+            <span class="eyebrow-ring" aria-hidden="true"></span>
+            <span class="eyebrow-label" data-scramble="FX INSTITUTE · INSTAGRAM AUTODM">FX INSTITUTE · INSTAGRAM AUTODM</span>
+          </div>
+          <h1 class="hero-h1">
+            <span class="h-line" id="hero-h1-l1" data-scramble="Connect Instagram.">Connect Instagram.</span>
+            <span class="h-line" id="hero-h1-l2" data-scramble="Automate Every DM.">Automate Every DM.</span>
+          </h1>
+          <p class="story-copy" id="hero-copy">
+            Log in directly with Instagram to load your live Reels and exact upload timestamps, analyze viral hook potential with AI, and send human-like follow-gated DMs.
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn-ig-primary" id="hero-ig-login">
+              <span class="ig-badge-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none" />
+                </svg>
+              </span>
+              <span id="hero-ig-btn-text">LOGIN WITH INSTAGRAM</span>
+            </button>
+            <button type="button" class="btn-secondary-dark" id="hero-btn-studio">
+              OPEN STUDIO
+            </button>
+          </div>
+          <div id="hero-auth-feedback" class="hero-auth-feedback" role="status"></div>
+        </div>
+
+        <aside class="hero-right-panel" id="hero-right-panel" aria-label="Live System Readiness">
+          <div class="hero-panel-head">
+            <span class="hero-panel-title">FXDM Signal Core · 3D Live</span>
+            <span id="hero-ig-status-tag" class="hero-panel-state">Awaiting Login</span>
+          </div>
+          <div id="hero-3d-stage" class="hero-3d-stage" title="Move pointer or click to pulse the 3D Signal Core"></div>
+          <div id="hero-panel-body" class="hero-panel-body">
+            <!-- Populated dynamically with real backend & Instagram OAuth status -->
+          </div>
+        </aside>
+      </section>
+
+      <!-- Story Moment 2: Section B -->
+      <section id="section-b" class="story-block section-b-block" aria-label="About FXDM Platform">
+        <div class="eyebrow" id="secb-eyebrow">
+          <span class="eyebrow-ring" aria-hidden="true"></span>
+          <span class="eyebrow-label" data-scramble="FXDM AUTOMATION">FXDM AUTOMATION</span>
+        </div>
+        <h2 class="secb-h2">
+          <span class="h-line" id="secb-h2-l1" data-scramble="Live Reels.">Live Reels.</span>
+          <span class="h-line" id="secb-h2-l2" data-scramble="Human-Grade Delivery.">Human-Grade Delivery.</span>
+        </h2>
+        <p class="story-copy" id="secb-copy">
+          Zero dummy placeholders. Inspect real uploaded videos from your connected Instagram account or local device, verify hook strength, and deliver links, images, and files.
+        </p>
+      </section>
+
+      <!-- Story Moment 3: Section C -->
+      <section id="section-c" class="story-block section-c-block" aria-label="Multi-Model AI Solution">
+        <div class="eyebrow eyebrow-center" id="secc-eyebrow">
+          <span class="eyebrow-ring" aria-hidden="true"></span>
+          <span class="eyebrow-label" data-scramble="TRIPLE AI FAILOVER">TRIPLE AI FAILOVER</span>
+        </div>
+        <h2 class="secc-h2">
+          <span class="h-line" id="secc-h2-l1" data-scramble="Gemini, Groq & Cloudflare">Gemini, Groq &amp; Cloudflare</span>
+          <span class="h-line" id="secc-h2-l2" data-scramble="10K+ Neurons Routing">10K+ Neurons Routing</span>
+        </h2>
+      </section>
+
+      <!-- Story Moment 4: Dashboard rising from the Radial Iris -->
+      <main id="dashboard-wrap" class="dashboard-wrap" aria-label="FXDM Instagram AutoDM Dashboard">
+        <div id="dashboard-card" class="dashboard-card">
+          <!-- Populated & wired by src/dashboard.ts -->
+        </div>
+      </main>
+
+      <!-- Scroll cue -->
+      <div id="scroll-cue" class="scroll-cue" aria-hidden="true">
+        <span>SCROLL OR OPEN STUDIO</span>
+        <span class="scroll-cue-bar"></span>
+      </div>
+    </div>
+
+    <script type="module" src="/src/index.ts"></script>
+  </body>
+</html>
